@@ -7,7 +7,7 @@ st.set_page_config(page_title="Ranking Maranata", page_icon="🏆", layout="wide
 
 # Inicializar Firebase (Evita erro de duplicidade)
 if not firebase_admin._apps:
-    cred = credentials.Certificate("seu-arquivo-firebase.json")
+    cred = credentials.Certificate("teste_nuvem.json")
     firebase_admin.initialize_app(cred)
 
 db = firestore.client()
